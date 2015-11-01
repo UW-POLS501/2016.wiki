@@ -12,5 +12,8 @@
 
 # Political Science
 
-- Harvard Gov 2000/2001
+- Harvard Gov 2000
+
+    - Matt Blackwell (Fall 2015) http://www.mattblackwell.org/files/teaching/gov2000-syllabus.pdf
+
 - UC Berkeley with Gailmard
