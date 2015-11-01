@@ -1,0 +1,5 @@
+- GitHub Education Page: https://education.github.com/
+- STAT 545: https://stat545-ubc.github.io/cm003_r-objects-git-toe-dip.html
+- http://www.hybridpedagogy.com/journal/push-pull-fork-github-for-academics/
+- Chronicle for Education: http://chronicle.com/blogs/profhacker/tag/github101
+- GitHub for writing https://www.hastac.org/blogs/harrisonm/2013/10/12/github-academia-and-collaborative-writing
