@@ -11,3 +11,16 @@ See course list [here](https://www.datacamp.com/courses)
 * [How to work with Quandl in R](https://www.datacamp.com/courses/quandl-r-tutorial)
 * [Data visualization in R with ggvis](https://www.datacamp.com/courses/ggvis-data-visualization-r-tutorial) Ignore. Going to use ggplot2 for 501/503. Will move to ggvis relatively soon as it matures.
 * [Data Analysis and Statistical Inference](https://www.datacamp.com/courses/statistical-inference-and-data-analysis) Cetinkaya-Rundel's course. Possibly some interest. 
+
+# TryR
+
+The O'Reilly Codeschool very simple intro to R: http://tryr.codeschool.com/
+
+# Swirl
+
+- Data Analysis
+- Exploratory Data Analysis
+- Getting and Cleaning Data
+- Statistical Inference
+- Regression Models
+- OpenIntro Stats 
