@@ -7,3 +7,4 @@
 - Nunn and Wantchekon (2011, AER) In GOVT 2000
 - UN parking tickets
 - Crowdsourced paper with Dark-Skinned players and red cards: https://osf.io/j5v8f/
+- Sprinting linear regression paper in Nature
