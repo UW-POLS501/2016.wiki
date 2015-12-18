@@ -1,0 +1,4 @@
+- Acquire data from common sources and load it into R
+- Clean and manipulate data using the dplyr verbs
+- Plot data using R and ggplot2
+- Create reproducible research documents with R markdown and knitr
