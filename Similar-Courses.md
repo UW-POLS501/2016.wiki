@@ -4,12 +4,23 @@
 - Previous 503
 - Sociology sequence
 
-# The Open Courses
+# MOOCs / Open Courses
 
-- Duke Stat 101: An undergrad intro-stats course, but it offers a lot in terms of its presentation, organization, and even content.
-- UBC Stat 545: Focus on the "tooling" of data science for academics 
-- John Hopkins Data Science
+- Duke, Sta 101: Data Analysis and Statistical Inference. An undergrad intro-stats course, but it offers a lot in terms of its presentation, organization, and even content. https://stat.duke.edu/courses/Spring15/sta101.001/
+- UBC Stat 545: Data wrangling, exploration and analysis with R. Focus on the "tooling" of data science for academics. https://stat545-ubc.github.io/
+- EdX Texas Foundations of Data Analysis, [Part 1: Statistics Using R](https://www.edx.org/course/foundations-data-analysis-part-1-utaustinx-ut-7-10x) and [Part 2: Inferential Statistics](https://www.edx.org/course/foundations-data-analysis-part-2-utaustinx-ut-7-20x)
+- John Hopkins Coursera Data Science sequence: https://www.coursera.org/specializations/jhu-data-science/1
 
+    - Data Scientist's Toolbox
+    - R programming
+    - Getting and Cleaning Data
+    - Exploratory Data Analysis
+    - Reproducible Research
+    - Statistical Inference
+    - Regression Models
+
+- Data carpentry http://www.datacarpentry.org/ and [Reproducible Research Curriculum](http://www.datacarpentry.org/blog/reproducible-research-curriculum/)
+- 
 # Political Science
 
 - Harvard Gov 2000
