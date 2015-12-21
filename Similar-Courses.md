@@ -21,10 +21,11 @@
 
 - Data carpentry http://www.datacarpentry.org/ and [Reproducible Research Curriculum](http://www.datacarpentry.org/blog/reproducible-research-curriculum/)
 - 
-# Political Science
+# Political Science and Social Sciences
 
 - Harvard Gov 2000
 
     - Matt Blackwell (Fall 2015) http://www.mattblackwell.org/files/teaching/gov2000-syllabus.pdf
 
 - UC Berkeley with Gailmard
+- Matthew Salganik, Sociology 504: Advanced Data Analysis for the Social Sciences, Princeton. http://www.princeton.edu/~mjs3/soc504_s2015/
